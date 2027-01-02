@@ -1,29 +1,29 @@
 .theme-dark, .theme-light {
-  --background-primary: #121318;
-  --background-primary-alt: #1f1f25;
-  --background-secondary: #1b1b21;
-  --background-secondary-alt: #1f1f25;
-  --background-modifier-border: #34343a;
-  --background-modifier-hover: #292a2f;
-  --titlebar-background: #1b1b21;
-  --titlebar-background-focused: #1b1b21;
+  --background-primary: #11140e;
+  --background-primary-alt: #1d211a;
+  --background-secondary: #191d16;
+  --background-secondary-alt: #1d211a;
+  --background-modifier-border: #33362f;
+  --background-modifier-hover: #282b24;
+  --titlebar-background: #191d16;
+  --titlebar-background-focused: #191d16;
 
-  --text-normal: #e3e1e9;
-  --text-muted: #c6c5d0;
-  --text-faint: #90909a;
-  --text-accent: #b9c3ff;
-  --text-accent-hover: #e5bad8;
-  --text-on-accent: #212c61;
-  --interactive-accent: #b9c3ff;
-  --interactive-accent-hover: #e5bad8;
+  --text-normal: #e2e3d9;
+  --text-muted: #c4c8ba;
+  --text-faint: #8e9286;
+  --text-accent: #add28e;
+  --text-accent-hover: #a0cfce;
+  --text-on-accent: #1b3704;
+  --interactive-accent: #add28e;
+  --interactive-accent-hover: #a0cfce;
 
-  --h1-color: #b9c3ff;
-  --h2-color: #e5bad8;
-  --h3-color: #c3c5dd;
-  --link-color: #b9c3ff;
-  --checkbox-color: #b9c3ff;
-  --tag-color: #b9c3ff;
-  --tag-background: #292a2f;
+  --h1-color: #add28e;
+  --h2-color: #a0cfce;
+  --h3-color: #becbae;
+  --link-color: #add28e;
+  --checkbox-color: #add28e;
+  --tag-color: #add28e;
+  --tag-background: #282b24;
 
   --radius-s: 8px;
   --radius-m: 12px;
